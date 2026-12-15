@@ -382,6 +382,9 @@ def draw_dog(c):
     c.line((512, 446), (512, 472), 6, INK)
     c.arc(486, 462, 27, 20, 15, 150, 6, INK)
     c.arc(540, 460, 27, 20, 30, 168, 6, INK)
+    # tiny tongue tip peeking out: caught, but still denying everything
+    c.ellipse(532, 488, 14, 17, (238, 130, 140), INK, 4)
+    c.line((532, 478), (532, 498), 3, (198, 92, 104))
     # a single fang of innocence? no -- just whisker dots
     for dx, dy in ((-52, 448), (-38, 462), (52, 448), (38, 462)):
         c.circle(512 + dx, dy, 3, GOLD_XD)
@@ -433,6 +436,8 @@ def draw_fluff_everywhere(c):
     c.cloud(352, 318, 22, 52)                        # stuck to an ear
     c.cloud(556, 430, 17, 53, shade=False)           # on the nose, denied
     c.cloud(640, 596, 24, 54)                        # on the shoulder
+    c.cloud(452, 796, 20, 55)                        # stuck to a front paw
+    c.cloud(512, 548, 15, 56, shade=False)           # caught on the collar tag
     # still airborne
     for cx, cy, s, seed in ((238, 420, 30, 61), (788, 420, 30, 62),
                             (196, 300, 22, 63), (828, 300, 22, 64),
